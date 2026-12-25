@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sgiscorpio-dot/listing-audit-mcp",
+  "description": "AI listing copy auditor: flags keyword stuffing, filler & risky claims with safe rewrites.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/sgiscorpio-dot/listing-audit-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://listing-audit-mcp.cloud.run/mcp"
+    }
+  ]
+}
