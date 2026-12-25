@@ -87,7 +87,7 @@ Returns supported marketplace profiles, claim categories, and recognized third-p
 {
   "mcpServers": {
     "listing-audit": {
-      "url": "https://listing-audit-mcp.cloud.run/mcp",
+      "url": "https://listing-audit-mcp-439283107438.us-east1.run.app/mcp",
       "headers": {
         "Authorization": "Bearer la_live_YOUR_API_KEY"
       }

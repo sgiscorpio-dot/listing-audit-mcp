@@ -10,7 +10,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://listing-audit-mcp.cloud.run/mcp"
+      "url": "https://listing-audit-mcp-439283107438.us-east1.run.app/mcp"
     }
   ]
 }
